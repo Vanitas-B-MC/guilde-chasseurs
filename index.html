@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guilde des Chasseurs — jeu de gestion idle</title>
+  <meta name="description" content="Jeu de gestion idle : recrute des chasseurs, envoie-les traquer des monstres et fais grandir ta guilde, même hors ligne.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="crest" aria-hidden="true">⚔️</span>
+      <div>
+        <h1>Guilde des Chasseurs</h1>
+        <p class="sub">Jeu de gestion idle</p>
+      </div>
+    </div>
+    <div id="resources" class="resources"></div>
+  </header>
+
+  <nav class="tabs">
+    <button data-tab="expeditions" class="active">🗺️ Expéditions</button>
+    <button data-tab="chasseurs">👥 Chasseurs</button>
+    <button data-tab="guilde">🏰 Guilde</button>
+    <button data-tab="renommee">⭐ Renommée</button>
+    <button data-tab="succes">🏆 Succès <span id="achBadge" class="badge"></span></button>
+    <button data-tab="options">⚙️ Options</button>
+  </nav>
+
+  <div class="layout">
+    <main id="view"></main>
+    <aside class="journal panel">
+      <h2>Journal</h2>
+      <ul id="log"></ul>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <footer>
+    Un projet de <a href="https://github.com/Vanitas-B-MC">Vanitas-B-MC</a> · HTML, CSS et JavaScript sans framework
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
